@@ -11,6 +11,13 @@ användar-orienterad text.
 
 ---
 
+## 2026-12-23 — Tydligare integritetspolicy
+
+- Policyn listar nu alla tjänster som webbplatsen och appen hämtar kartor,
+  typsnitt och uppdateringar från, och förklarar vad en karttjänst kan se.
+- Datumet för senaste ändring står överst på sidan.
+- Tabellerna i policyn och villkoren går att läsa i mobilen.
+
 ## 2026-11-25 — AI-frågor: besked till iPhone-användare
 
 - Startsidan och `/skapa` säger nu vad som gäller med iPhone: skapa frågorna
