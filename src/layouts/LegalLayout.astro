@@ -135,6 +135,13 @@ const alternateUrl = directAltUrl ?? frontmatter?.alternateUrl;
     margin: 1.5rem 0;
     font-size: 0.95rem;
   }
+  /* Breda tabeller rullar i sidled i mobilen i stället för att bredda sidan. */
+  @media (max-width: 640px) {
+    .prose-content :global(table) {
+      display: block;
+      overflow-x: auto;
+    }
+  }
   .prose-content :global(th),
   .prose-content :global(td) {
     border: 1px solid #D9D2C2;
